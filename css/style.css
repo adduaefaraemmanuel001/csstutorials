@@ -1,0 +1,32 @@
+*{
+    padding: o;
+    margin: 0;
+    border: 1px solid red;
+}
+
+body {
+      background-color: black;
+}
+
+ .box {
+        width: 320px;
+        margin: 32px auto;
+        height: auto;
+        background-color: black;
+        color: white;
+        padding: 25px;
+    }
+#selected-box img,
+.boximg {
+          width: 100%;
+        }
+
+#selected-box {
+                width: 320px;
+                margin: 32px auto;
+                height: auto;
+                background-color: #1157b2;
+                color: white;
+                padding: 25px;
+}
+
